@@ -10,7 +10,7 @@ The video shows v3 and v3 + v4 on the same start (official seed 2, episode 3), w
 
 ## What these rounds did
 
-Round 4 tested the v3 policy more strictly: six new evaluation seeds (4 to 9), a wider test where blocks move up to 5 cm instead of 3 cm, shorter execution horizons (50, 25 and 10 of the 100 predicted actions), and a policy trained on 50 of the 80 v3 episodes. Running only part of each predicted chunk made v3 worse at every step (27, 7 and 0 of 51, against 48 with all 100 actions).
+Round 4 tested the v3 policy more strictly: six new evaluation seeds (4 to 9), a wider test where blocks move up to 5 cm instead of 3 cm, shorter execution horizons (50, 25 and 10 of the 100 predicted actions), and a policy trained on 50 of the 80 v3 episodes. Running only part of each predicted chunk made v3 worse at each shorter horizon (27, 7 and 0 of 51, against 48 with all 100 actions).
 
 Most v3 failures had the green block near the top edge of its range (y of at least 0.84 m). Round 5 added data around that edge, and v3 + v4 removed 11 of the 13 v3 failures on seeds 1 to 9.
 
