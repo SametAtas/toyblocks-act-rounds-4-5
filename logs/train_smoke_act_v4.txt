@@ -1,0 +1,137 @@
+INFO 2026-12-20 01:43:17 ot_train.py:197 {'batch_size': 8,
+ 'checkpoint_path': None,
+ 'dataset': {'episodes': None,
+             'image_transforms': {'enable': False,
+                                  'max_num_transforms': 3,
+                                  'random_order': False,
+                                  'tfs': {'affine': {'kwargs': {'degrees': [-5.0,
+                                                                            5.0],
+                                                                'translate': [0.05,
+                                                                              0.05]},
+                                                     'type': 'RandomAffine',
+                                                     'weight': 1.0},
+                                          'brightness': {'kwargs': {'brightness': [0.8,
+                                                                                   1.2]},
+                                                         'type': 'ColorJitter',
+                                                         'weight': 1.0},
+                                          'contrast': {'kwargs': {'contrast': [0.8,
+                                                                               1.2]},
+                                                       'type': 'ColorJitter',
+                                                       'weight': 1.0},
+                                          'hue': {'kwargs': {'hue': [-0.05,
+                                                                     0.05]},
+                                                  'type': 'ColorJitter',
+                                                  'weight': 1.0},
+                                          'saturation': {'kwargs': {'saturation': [0.5,
+                                                                                   1.5]},
+                                                         'type': 'ColorJitter',
+                                                         'weight': 1.0},
+                                          'sharpness': {'kwargs': {'sharpness': [0.5,
+                                                                                 1.5]},
+                                                        'type': 'SharpnessJitter',
+                                                        'weight': 1.0}}},
+             'repo_id': 'Group2-ToyBlocksCollection/toyblocks_v4',
+             'revision': None,
+             'root': 'datasets/Group2-ToyBlocksCollection/toyblocks_v4',
+             'streaming': False,
+             'use_imagenet_stats': True,
+             'video_backend': 'torchcodec'},
+ 'env': None,
+ 'eval': {'batch_size': 50, 'n_episodes': 50, 'use_async_envs': False},
+ 'eval_freq': 20000,
+ 'job_name': 'smoke_act_v4',
+ 'log_freq': 200,
+ 'num_workers': 4,
+ 'optimizer': {'betas': [0.9, 0.999],
+               'eps': 1e-08,
+               'grad_clip_norm': 10.0,
+               'lr': 1e-05,
+               'type': 'adamw',
+               'weight_decay': 0.0001},
+ 'output_dir': 'outputs/train/smoke_act_v4',
+ 'peft': None,
+ 'policy': {'chunk_size': 100,
+            'device': 'cuda',
+            'dim_feedforward': 3200,
+            'dim_model': 512,
+            'dropout': 0.1,
+            'feedforward_activation': 'relu',
+            'input_features': {'observation.images.front': {'shape': [3,
+                                                                      480,
+                                                                      640],
+                                                            'type': <FeatureType.VISUAL: 'VISUAL'>},
+                               'observation.images.wrist': {'shape': [3,
+                                                                      480,
+                                                                      640],
+                                                            'type': <FeatureType.VISUAL: 'VISUAL'>},
+                               'observation.state': {'shape': [9],
+                                                     'type': <FeatureType.STATE: 'STATE'>}},
+            'kl_weight': 10.0,
+            'latent_dim': 32,
+            'license': None,
+            'n_action_steps': 100,
+            'n_decoder_layers': 1,
+            'n_encoder_layers': 4,
+            'n_heads': 8,
+            'n_obs_steps': 1,
+            'n_vae_encoder_layers': 4,
+            'normalization_mapping': {'ACTION': <NormalizationMode.MEAN_STD: 'MEAN_STD'>,
+                                      'STATE': <NormalizationMode.MEAN_STD: 'MEAN_STD'>,
+                                      'VISUAL': <NormalizationMode.MEAN_STD: 'MEAN_STD'>},
+            'optimizer_lr': 1e-05,
+            'optimizer_lr_backbone': 1e-05,
+            'optimizer_weight_decay': 0.0001,
+            'output_features': {'action': {'shape': [8],
+                                           'type': <FeatureType.ACTION: 'ACTION'>}},
+            'pre_norm': False,
+            'pretrained_backbone_weights': 'ResNet18_Weights.IMAGENET1K_V1',
+            'pretrained_path': None,
+            'private': None,
+            'push_to_hub': False,
+            'replace_final_stride_with_dilation': 0,
+            'repo_id': None,
+            'tags': None,
+            'temporal_ensemble_coeff': None,
+            'type': 'act',
+            'use_amp': False,
+            'use_peft': False,
+            'use_vae': True,
+            'vision_backbone': 'resnet18'},
+ 'rabc_epsilon': 1e-06,
+ 'rabc_head_mode': 'sparse',
+ 'rabc_kappa': 0.01,
+ 'rabc_progress_path': None,
+ 'rename_map': {},
+ 'resume': False,
+ 'save_checkpoint': True,
+ 'save_freq': 20,
+ 'scheduler': None,
+ 'seed': 1000,
+ 'steps': 20,
+ 'tolerance_s': 0.0001,
+ 'use_policy_training_preset': True,
+ 'use_rabc': False,
+ 'wandb': {'disable_artifact': False,
+           'enable': False,
+           'entity': None,
+           'mode': None,
+           'notes': None,
+           'project': 'lerobot',
+           'run_id': None}}
+INFO 2026-12-20 01:43:17 ot_train.py:205 Logs will be saved locally.
+INFO 2026-12-20 01:43:17 ot_train.py:217 Creating dataset
+INFO 2026-12-20 01:43:17 eo_utils.py:106 Using video codec: libsvtav1
+INFO 2026-12-20 01:43:17 ot_train.py:235 Creating policy
+INFO 2026-12-20 01:43:18 ot_train.py:290 Creating optimizer and scheduler
+INFO 2026-12-20 01:43:18 ot_train.py:325 Output dir: outputs/train/smoke_act_v4
+INFO 2026-12-20 01:43:18 ot_train.py:332 cfg.steps=20 (20)
+INFO 2026-12-20 01:43:18 ot_train.py:333 dataset.num_frames=395275 (395K)
+INFO 2026-12-20 01:43:18 ot_train.py:334 dataset.num_episodes=163
+INFO 2026-12-20 01:43:18 ot_train.py:337 Effective batch size: 8 x 1 = 8
+INFO 2026-12-20 01:43:18 ot_train.py:338 num_learnable_params=51602312 (52M)
+INFO 2026-12-20 01:43:18 ot_train.py:339 num_total_params=51602312 (52M)
+Training:   0%|          | 0/20 [00:00<?, ?step/s]INFO 2026-12-20 01:43:18 ot_train.py:403 Start offline training on a fixed dataset, with effective batch size: 8
+Training:   5%|▌         | 1/20 [00:01<00:33,  1.77s/step]Training:  15%|█▌        | 3/20 [00:01<00:08,  2.01step/s]Training:  30%|███       | 6/20 [00:02<00:03,  4.48step/s]Training:  40%|████      | 8/20 [00:02<00:01,  6.20step/s]Training:  50%|█████     | 10/20 [00:02<00:01,  7.98step/s]Training:  60%|██████    | 12/20 [00:02<00:00,  9.36step/s]Training:  70%|███████   | 14/20 [00:02<00:00, 10.57step/s]Training:  80%|████████  | 16/20 [00:02<00:00, 11.36step/s]Training:  90%|█████████ | 18/20 [00:02<00:00, 11.99step/s]Training: 100%|██████████| 20/20 [00:02<00:00, 12.25step/s]INFO 2026-12-20 01:43:21 ot_train.py:455 Checkpoint policy after step 20
+Training: 100%|██████████| 20/20 [00:03<00:00,  5.35step/s]
+INFO 2026-12-20 01:43:22 ot_train.py:529 End of training
+exit 0

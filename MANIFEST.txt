@@ -1,0 +1,79 @@
+MANIFEST: logs of rounds 4 and 5 (Group 2, Toy Blocks Collection)
+
+logs/ all text logs; outputs/rollout/ one JSONL per rollout; outputs/train/<run>/train_config.json the final training settings;
+new_round/ scripts and videos/README.txt; my_specs/ and packages/ the two new v4 files. No datasets, weights or videos.
+
+NOT RESULTS: do not count these
+
+Rollout logs (text log | JSONL | episodes | why)
+  logs/aborted1_v2_pub_s3.txt | outputs/rollout/20261219-175402.jsonl | 0 | aborted by hand, no finished episode
+  logs/aborted1_v3_wide_s1.txt | outputs/rollout/20261219-175333.jsonl | 0 | aborted by hand, no finished episode
+  logs/roll_smoke2_v3_s1.txt | outputs/rollout/20261219-173938.jsonl | 1 | smoke test
+  logs/roll_smoke_v3_s1.txt | no JSONL written | 0 | smoke test
+  logs/roll_smoke_v3h25_s1.txt | outputs/rollout/20261219-222149.jsonl | 1 | smoke test
+  logs/video_v3_pub_s1.txt | outputs/rollout/20261219-175905.jsonl | 1 | recording for the talk clips
+  logs/video_v3_pub_s2.txt | outputs/rollout/20261219-184720.jsonl | 4 | recording for the talk clips
+Training and collection smoke tests:
+  logs/datagen_v4_smoke1.txt
+  logs/datagen_v4_smoke4.txt
+  logs/smoke0.txt
+  logs/smoke1.txt
+  logs/train_smoke_act_v34.txt
+  logs/train_smoke_act_v34aug.txt
+  logs/train_smoke_act_v4.txt
+Notes:
+  logs/smoke0.txt failed: the installed PyTorch did not support this GPU; smoke1.txt is the repeat that passed.
+  logs/install_sim.txt is from a second install run; the first log was overwritten.
+  queue_gpu2b.txt and queue_gpu3b.txt belong to the two aborted runs.
+
+RESULTS: 50 rollout runs of 17 episodes (text log | JSONL)
+  logs/roll_v2_pub_s1.txt | outputs/rollout/20261219-174343.jsonl
+  logs/roll_v2_pub_s2.txt | outputs/rollout/20261219-180240.jsonl
+  logs/roll_v2_pub_s3.txt | outputs/rollout/20261219-180444.jsonl
+  logs/roll_v34_pub_s1.txt | outputs/rollout/20261220-044817.jsonl
+  logs/roll_v34_pub_s2.txt | outputs/rollout/20261220-044918.jsonl
+  logs/roll_v34_pub_s3.txt | outputs/rollout/20261220-045019.jsonl
+  logs/roll_v34_pub_s4.txt | outputs/rollout/20261220-063239.jsonl
+  logs/roll_v34_pub_s5.txt | outputs/rollout/20261220-063259.jsonl
+  logs/roll_v34_pub_s6.txt | outputs/rollout/20261220-063318.jsonl
+  logs/roll_v34_pub_s7.txt | outputs/rollout/20261220-063034.jsonl
+  logs/roll_v34_pub_s8.txt | outputs/rollout/20261220-063116.jsonl
+  logs/roll_v34_pub_s9.txt | outputs/rollout/20261220-063157.jsonl
+  logs/roll_v34_wide_s1.txt | outputs/rollout/20261220-052958.jsonl
+  logs/roll_v34_wide_s2.txt | outputs/rollout/20261220-071135.jsonl
+  logs/roll_v34_wide_s3.txt | outputs/rollout/20261220-071156.jsonl
+  logs/roll_v34aug_pub_s1.txt | outputs/rollout/20261220-044837.jsonl
+  logs/roll_v34aug_pub_s2.txt | outputs/rollout/20261220-044939.jsonl
+  logs/roll_v34aug_pub_s3.txt | outputs/rollout/20261220-045040.jsonl
+  logs/roll_v34aug_wide_s1.txt | outputs/rollout/20261220-053028.jsonl
+  logs/roll_v3_pub_s1.txt | outputs/rollout/20261219-174210.jsonl
+  logs/roll_v3_pub_s2.txt | outputs/rollout/20261219-182402.jsonl
+  logs/roll_v3_pub_s3.txt | outputs/rollout/20261219-190731.jsonl
+  logs/roll_v3_pub_s4.txt | outputs/rollout/20261219-180207.jsonl
+  logs/roll_v3_pub_s5.txt | outputs/rollout/20261219-184213.jsonl
+  logs/roll_v3_pub_s6.txt | outputs/rollout/20261219-190126.jsonl
+  logs/roll_v3_pub_s7.txt | outputs/rollout/20261220-063056.jsonl
+  logs/roll_v3_pub_s8.txt | outputs/rollout/20261220-063137.jsonl
+  logs/roll_v3_pub_s9.txt | outputs/rollout/20261220-063217.jsonl
+  logs/roll_v3_wide_s1.txt | outputs/rollout/20261219-180419.jsonl
+  logs/roll_v3_wide_s2.txt | outputs/rollout/20261219-185709.jsonl
+  logs/roll_v3_wide_s3.txt | outputs/rollout/20261219-190052.jsonl
+  logs/roll_v3h10_pub_s1.txt | outputs/rollout/20261219-223059.jsonl
+  logs/roll_v3h10_pub_s2.txt | outputs/rollout/20261219-223314.jsonl
+  logs/roll_v3h10_pub_s3.txt | outputs/rollout/20261219-233622.jsonl
+  logs/roll_v3h10_wide_s1.txt | outputs/rollout/20261219-233327.jsonl
+  logs/roll_v3h25_pub_s1.txt | outputs/rollout/20261219-223036.jsonl
+  logs/roll_v3h25_pub_s2.txt | outputs/rollout/20261219-223147.jsonl
+  logs/roll_v3h25_pub_s3.txt | outputs/rollout/20261219-232952.jsonl
+  logs/roll_v3h25_wide_s1.txt | outputs/rollout/20261219-232834.jsonl
+  logs/roll_v3h50_pub_s1.txt | outputs/rollout/20261219-223009.jsonl
+  logs/roll_v3h50_pub_s2.txt | outputs/rollout/20261219-223123.jsonl
+  logs/roll_v3h50_pub_s3.txt | outputs/rollout/20261219-231948.jsonl
+  logs/roll_v3h50_wide_s1.txt | outputs/rollout/20261219-231644.jsonl
+  logs/roll_v3s50_pub_s1.txt | outputs/rollout/20261219-193124.jsonl
+  logs/roll_v3s50_pub_s2.txt | outputs/rollout/20261219-193244.jsonl
+  logs/roll_v3s50_pub_s3.txt | outputs/rollout/20261219-193448.jsonl
+  logs/roll_v4_pub_s1.txt | outputs/rollout/20261220-044755.jsonl
+  logs/roll_v4_pub_s2.txt | outputs/rollout/20261220-044858.jsonl
+  logs/roll_v4_pub_s3.txt | outputs/rollout/20261220-044959.jsonl
+  logs/roll_v4_wide_s1.txt | outputs/rollout/20261220-052923.jsonl

@@ -1,0 +1,5 @@
+Round 5 selection rule. Written 2026-12-20 01:43:12 CST, before any training or rollout of act_v4, act_v34 or act_v34aug.
+1. The winner is the model with the highest official-eval total (eval/toy_blocks_collection_eval.py) over seeds 1 to 3, 17 episodes each, horizon 100.
+2. Tie: the highest wide-eval total (eval/toy_blocks_wide_eval.py) over seeds 1 to 3.
+3. Still tied: the simpler model, in the order act_v34, act_v4, act_v34aug.
+Held-out official seeds 7 to 9 are run only afterwards, for the winner and for act_v3, and are not used to choose.

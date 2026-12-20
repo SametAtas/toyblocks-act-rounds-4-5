@@ -1,0 +1,9 @@
+act_v34aug: image augmentation in training (--dataset.image_transforms.enable=true). Settings read from the saved smoke-test train_config.json; the real run uses the same flags, see the top of logs/train_act_v34aug.txt.
+my_specs/image_augmentation.ttl sets ranges for the scene light (intensity, colour temperature). LeRobot has no such image transforms, so its defaults were used.
+enable=True; up to 3 of these per frame, random_order=False:
+  brightness ColorJitter {'brightness': [0.8, 1.2]} weight 1.0
+  contrast ColorJitter {'contrast': [0.8, 1.2]} weight 1.0
+  saturation ColorJitter {'saturation': [0.5, 1.5]} weight 1.0
+  hue ColorJitter {'hue': [-0.05, 0.05]} weight 1.0
+  sharpness SharpnessJitter {'sharpness': [0.5, 1.5]} weight 1.0
+  affine RandomAffine {'degrees': [-5.0, 5.0], 'translate': [0.05, 0.05]} weight 1.0

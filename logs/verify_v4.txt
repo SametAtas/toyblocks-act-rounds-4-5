@@ -1,0 +1,30 @@
+Store   : stores/toyblocks_v4
+Spec    : object_pose_v4  (/home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/my_specs/object_pose_v4.ttl)
+Episodes: 163
+
+[blue_block] x=3.280..3.380  y=0.770..0.870  covered 9/9 cells (>= 1 each)
+
+[green_block] x=3.400..3.500  y=0.770..0.870  covered 9/9 cells (>= 1 each)
+
+[red_block] x=3.340..3.440  y=0.670..0.770  covered 9/9 cells (>= 1 each)
+
+
+RESULT: coverage spec met
+
+================================================================================
+
+Store   : stores/toyblocks_v4
+Spec    : image_augmentation  (/home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/my_specs/image_augmentation.ttl)
+Episodes: 163
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K  covered 9/9 cells (>= 1 each)
+
+
+RESULT: coverage spec met
+
+Findings written to stores/toyblocks_v4/findings/
+Figures written to stores/toyblocks_v4/figures/ (4):
+  stores/toyblocks_v4/figures/object_pose_v4__blue_block.png
+  stores/toyblocks_v4/figures/object_pose_v4__green_block.png
+  stores/toyblocks_v4/figures/object_pose_v4__red_block.png
+  stores/toyblocks_v4/figures/image_augmentation__rect_light.png

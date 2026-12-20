@@ -1,0 +1,14 @@
+part toyblocks_v4_part0: 16 episodes, 38800 frames
+part toyblocks_v4_part1: 16 episodes, 38800 frames
+part toyblocks_v4_part2: 18 episodes, 43650 frames
+part toyblocks_v4_part3: 16 episodes, 38800 frames
+part toyblocks_v4_part4: 17 episodes, 41225 frames
+part toyblocks_v4_part5: 13 episodes, 31525 frames
+part toyblocks_v4_part6: 17 episodes, 41225 frames
+part toyblocks_v4_part7: 16 episodes, 38800 frames
+part toyblocks_v4_part8: 17 episodes, 41225 frames
+part toyblocks_v4_part9: 17 episodes, 41225 frames
+Validate all meta data:   0%|          | 0/10 [00:00<?, ?it/s]Validate all meta data: 100%|██████████| 10/10 [00:00<00:00, 69788.75it/s]
+Copy data and videos:   0%|          | 0/10 [00:00<?, ?it/s]Copy data and videos:  10%|█         | 1/10 [00:00<00:07,  1.20it/s]Copy data and videos:  20%|██        | 2/10 [00:02<00:09,  1.18s/it]Copy data and videos:  30%|███       | 3/10 [00:04<00:10,  1.53s/it]Copy data and videos:  40%|████      | 4/10 [00:06<00:10,  1.81s/it]Copy data and videos:  50%|█████     | 5/10 [00:08<00:10,  2.08s/it]Copy data and videos:  60%|██████    | 6/10 [00:11<00:09,  2.27s/it]Copy data and videos:  70%|███████   | 7/10 [00:14<00:07,  2.51s/it]Copy data and videos:  80%|████████  | 8/10 [00:17<00:05,  2.74s/it]Copy data and videos:  90%|█████████ | 9/10 [00:21<00:02,  2.95s/it]Copy data and videos: 100%|██████████| 10/10 [00:25<00:00,  3.20s/it]Copy data and videos: 100%|██████████| 10/10 [00:25<00:00,  2.50s/it]
+merged toyblocks_v4: 163 episodes, 395275 frames, fps 60
+boundary frames of every part identical after the merge: OK

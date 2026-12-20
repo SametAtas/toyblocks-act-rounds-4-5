@@ -1,0 +1,54 @@
+Uninstalled 2 packages in 3ms
+Installed 2 packages in 13ms
+Store   : stores/toyblocks_v2
+Spec    : object_pose  (/home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/my_specs/object_pose.ttl)
+Episodes: 50
+
+[blue_block] x=3.300..3.360  y=0.790..0.850  covered 0/9 cells (>= 1 each)
+
+[green_block] x=3.420..3.480  y=0.790..0.850  covered 0/9 cells (>= 1 each)
+
+[red_block] x=3.360..3.420  y=0.690..0.750  covered 0/9 cells (>= 1 each)
+
+VIOLATION 'blue_block' cell (i=0, j=0) x=[3.3, 3.32] y=[0.79, 0.81] has 0 episode(s); needs at least 1  [spec/object_pose/blue_block_grid/cell/0]
+VIOLATION 'blue_block' cell (i=0, j=1) x=[3.3, 3.32] y=[0.81, 0.83] has 0 episode(s); needs at least 1  [spec/object_pose/blue_block_grid/cell/3]
+VIOLATION 'blue_block' cell (i=0, j=2) x=[3.3, 3.32] y=[0.83, 0.85] has 0 episode(s); needs at least 1  [spec/object_pose/blue_block_grid/cell/6]
+VIOLATION 'blue_block' cell (i=1, j=0) x=[3.32, 3.34] y=[0.79, 0.81] has 0 episode(s); needs at least 1  [spec/object_pose/blue_block_grid/cell/1]
+VIOLATION 'blue_block' cell (i=1, j=1) x=[3.32, 3.34] y=[0.81, 0.83] has 0 episode(s); needs at least 1  [spec/object_pose/blue_block_grid/cell/4]
+VIOLATION 'blue_block' cell (i=1, j=2) x=[3.32, 3.34] y=[0.83, 0.85] has 0 episode(s); needs at least 1  [spec/object_pose/blue_block_grid/cell/7]
+VIOLATION 'blue_block' cell (i=2, j=0) x=[3.34, 3.36] y=[0.79, 0.81] has 0 episode(s); needs at least 1  [spec/object_pose/blue_block_grid/cell/2]
+VIOLATION 'blue_block' cell (i=2, j=1) x=[3.34, 3.36] y=[0.81, 0.83] has 0 episode(s); needs at least 1  [spec/object_pose/blue_block_grid/cell/5]
+VIOLATION 'blue_block' cell (i=2, j=2) x=[3.34, 3.36] y=[0.83, 0.85] has 0 episode(s); needs at least 1  [spec/object_pose/blue_block_grid/cell/8]
+VIOLATION 'green_block' cell (i=0, j=0) x=[3.42, 3.44] y=[0.79, 0.81] has 0 episode(s); needs at least 1  [spec/object_pose/green_block_grid/cell/0]
+          ... and 17 more VIOLATION lines (all of them are in findings/*.ttl in the store)
+WARNING   Episode 0: initial position of 'blue_block' at (3.410331, 0.783894) is outside the required area; it does not count toward coverage  [toyblocks_v2]
+WARNING   Episode 0: initial position of 'green_block' at (3.273413, 0.921641) is outside the required area; it does not count toward coverage  [toyblocks_v2]
+WARNING   Episode 0: initial position of 'red_block' at (3.484844, 0.899345) is outside the required area; it does not count toward coverage  [toyblocks_v2]
+WARNING   Episode 10: initial position of 'blue_block' at (3.385509, 0.824317) is outside the required area; it does not count toward coverage  [toyblocks_v2]
+WARNING   Episode 10: initial position of 'green_block' at (3.274468, 0.945187) is outside the required area; it does not count toward coverage  [toyblocks_v2]
+WARNING   Episode 10: initial position of 'red_block' at (3.490581, 0.886167) is outside the required area; it does not count toward coverage  [toyblocks_v2]
+WARNING   Episode 11: initial position of 'blue_block' at (3.373878, 0.771657) is outside the required area; it does not count toward coverage  [toyblocks_v2]
+WARNING   Episode 11: initial position of 'green_block' at (3.2472, 0.927405) is outside the required area; it does not count toward coverage  [toyblocks_v2]
+WARNING   Episode 11: initial position of 'red_block' at (3.495618, 0.913489) is outside the required area; it does not count toward coverage  [toyblocks_v2]
+WARNING   Episode 12: initial position of 'blue_block' at (3.394977, 0.802459) is outside the required area; it does not count toward coverage  [toyblocks_v2]
+          ... and 140 more WARNING lines (all of them are in findings/*.ttl in the store)
+
+RESULT: coverage spec NOT met
+
+================================================================================
+
+Store   : stores/toyblocks_v2
+Spec    : image_augmentation  (/home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/my_specs/image_augmentation.ttl)
+Episodes: 50
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K  covered 9/9 cells (>= 1 each)
+
+
+RESULT: coverage spec met
+
+Findings written to stores/toyblocks_v2/findings/
+Figures written to stores/toyblocks_v2/figures/ (4):
+  stores/toyblocks_v2/figures/object_pose__blue_block.png
+  stores/toyblocks_v2/figures/object_pose__green_block.png
+  stores/toyblocks_v2/figures/object_pose__red_block.png
+  stores/toyblocks_v2/figures/image_augmentation__rect_light.png

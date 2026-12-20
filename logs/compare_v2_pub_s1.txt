@@ -1,0 +1,78 @@
+Store   : stores/toyblocks_v2
+Spec    : object_pose
+Rollout : 20261219-174343  (eval/toy_blocks_collection_eval.py, seed 1)
+Runs    : 17 finished, 0 succeeded
+
+[blue_block] your area x=3.300..3.360 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 1 episodes each
+  covered: 0/9 sampled cells, 0/17 runs (0%)
+  success: 0/0 covered vs 0/17 not covered
+
+[green_block] your area x=3.420..3.480 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 1 episodes each
+  covered: 0/8 sampled cells, 0/17 runs (0%)
+  success: 0/0 covered vs 0/17 not covered
+
+[red_block] your area x=3.360..3.420 y=0.690..0.750, cell 0.02 x 0.02, 3x3 cells, >= 1 episodes each
+  covered: 0/8 sampled cells, 0/17 runs (0%)
+  success: 0/0 covered vs 0/17 not covered
+
+In distribution (covered on every axis: object_pose): 0/17 runs (0%)
+  success 0/0 in distribution vs 0/17 outside
+
+Record more episodes here (25 more at least; cells with failed rollout runs first):
+  blue_block cell (i=0, j=2) x=[3.300, 3.320] y=[0.830, 0.850] centre (3.310, 0.840): has 0, needs 1 more; 4 rollout run(s) started here, 4 failed
+  blue_block cell (i=0, j=0) x=[3.300, 3.320] y=[0.790, 0.810] centre (3.310, 0.800): has 0, needs 1 more; 3 rollout run(s) started here, 3 failed
+  blue_block cell (i=1, j=2) x=[3.320, 3.340] y=[0.830, 0.850] centre (3.330, 0.840): has 0, needs 1 more; 3 rollout run(s) started here, 3 failed
+  green_block cell (i=2, j=0) x=[3.460, 3.480] y=[0.790, 0.810] centre (3.470, 0.800): has 0, needs 1 more; 3 rollout run(s) started here, 3 failed
+  green_block cell (i=1, j=2) x=[3.440, 3.460] y=[0.830, 0.850] centre (3.450, 0.840): has 0, needs 1 more; 3 rollout run(s) started here, 3 failed
+  green_block cell (i=2, j=2) x=[3.460, 3.480] y=[0.830, 0.850] centre (3.470, 0.840): has 0, needs 1 more; 3 rollout run(s) started here, 3 failed
+  red_block cell (i=0, j=0) x=[3.360, 3.380] y=[0.690, 0.710] centre (3.370, 0.700): has 0, needs 1 more; 3 rollout run(s) started here, 3 failed
+  red_block cell (i=1, j=0) x=[3.380, 3.400] y=[0.690, 0.710] centre (3.390, 0.700): has 0, needs 1 more; 3 rollout run(s) started here, 3 failed
+  red_block cell (i=1, j=2) x=[3.380, 3.400] y=[0.730, 0.750] centre (3.390, 0.740): has 0, needs 1 more; 3 rollout run(s) started here, 3 failed
+  blue_block cell (i=2, j=2) x=[3.340, 3.360] y=[0.830, 0.850] centre (3.350, 0.840): has 0, needs 1 more; 2 rollout run(s) started here, 2 failed
+  green_block cell (i=1, j=0) x=[3.440, 3.460] y=[0.790, 0.810] centre (3.450, 0.800): has 0, needs 1 more; 2 rollout run(s) started here, 2 failed
+  green_block cell (i=0, j=1) x=[3.420, 3.440] y=[0.810, 0.830] centre (3.430, 0.820): has 0, needs 1 more; 2 rollout run(s) started here, 2 failed
+  green_block cell (i=0, j=2) x=[3.420, 3.440] y=[0.830, 0.850] centre (3.430, 0.840): has 0, needs 1 more; 2 rollout run(s) started here, 2 failed
+  red_block cell (i=1, j=1) x=[3.380, 3.400] y=[0.710, 0.730] centre (3.390, 0.720): has 0, needs 1 more; 2 rollout run(s) started here, 2 failed
+          ... and 12 more hint lines (all of them are in findings/*.ttl in the store)
+WARNING   The rollout's checkpoint was trained on 'group2/toyblocks_v2', not on /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/datasets/Group2-ToyBlocksCollection/toyblocks_v2; the comparison describes a dataset the policy did not learn from  [checkpoints/act_v2]
+WARNING   'blue_block': 9 of 9 sampled cell(s) are not covered by the dataset (17 run(s), 17 failed)  [blue_block/cell/(0, 0), blue_block/cell/(1, 0), blue_block/cell/(2, 0) (+6 more)]
+WARNING   'green_block': 8 of 8 sampled cell(s) are not covered by the dataset (17 run(s), 17 failed)  [green_block/cell/(1, 0), green_block/cell/(2, 0), green_block/cell/(0, 1) (+5 more)]
+WARNING   'red_block': 8 of 8 sampled cell(s) are not covered by the dataset (17 run(s), 17 failed)  [red_block/cell/(0, 0), red_block/cell/(1, 0), red_block/cell/(2, 0) (+5 more)]
+
+RESULT: the dataset does NOT cover every rollout run; see above
+
+================================================================================
+
+Store   : stores/toyblocks_v2
+Spec    : image_augmentation
+Rollout : 20261219-174343  (eval/toy_blocks_collection_eval.py, seed 1)
+Runs    : 17 finished, 0 succeeded
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K, 3x3 cells, >= 1 episodes each
+  covered: 17/17 runs (100%)
+  success: 0/17 covered vs 0/0 not covered
+
+In distribution (covered on every axis: image_augmentation): 17/17 runs (100%)
+  success 0/17 in distribution vs 0/0 outside
+
+WARNING   The rollout's checkpoint was trained on 'group2/toyblocks_v2', not on /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/datasets/Group2-ToyBlocksCollection/toyblocks_v2; the comparison describes a dataset the policy did not learn from  [checkpoints/act_v2]
+
+RESULT: the dataset covers every rollout run
+
+================================================================================
+
+COMBINED (all spec files together)
+Rollout : 20261219-174343
+Specs   : object_pose, image_augmentation
+
+In distribution on every axis (object_pose, image_augmentation): 0/17 runs (0%)
+  success 0/0 in distribution vs 0/17 outside
+
+RESULT: the dataset does NOT cover every rollout run on every axis
+
+Findings written to stores/toyblocks_v2/findings/
+Figures written to stores/toyblocks_v2/figures/compare/ (4):
+  stores/toyblocks_v2/figures/compare/object_pose__20261219-174343__blue_block.png
+  stores/toyblocks_v2/figures/compare/object_pose__20261219-174343__green_block.png
+  stores/toyblocks_v2/figures/compare/object_pose__20261219-174343__red_block.png
+  stores/toyblocks_v2/figures/compare/image_augmentation__20261219-174343__rect_light.png

@@ -1,0 +1,70 @@
+Store   : stores/toyblocks_v3
+Spec    : object_pose
+Rollout : 20261219-190052  (eval/toy_blocks_wide_eval.py, seed 3)
+Runs    : 17 finished, 6 succeeded
+
+[blue_block] your area x=3.300..3.360 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 1 episodes each
+  8 run(s) started outside your area, in 7 cell(s) of the same size
+  covered: 8/15 sampled cells, 9/17 runs (53%)
+  success: 5/9 covered vs 1/8 not covered
+
+[green_block] your area x=3.420..3.480 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 1 episodes each
+  10 run(s) started outside your area, in 8 cell(s) of the same size
+  covered: 5/13 sampled cells, 7/17 runs (41%)
+  success: 4/7 covered vs 2/10 not covered
+
+[red_block] your area x=3.360..3.420 y=0.690..0.750, cell 0.02 x 0.02, 3x3 cells, >= 1 episodes each
+  13 run(s) started outside your area, in 9 cell(s) of the same size
+  covered: 4/13 sampled cells, 4/17 runs (24%)
+  success: 3/4 covered vs 3/13 not covered
+
+In distribution (covered on every axis: object_pose): 1/17 runs (6%)
+  success 1/1 in distribution vs 5/16 outside
+
+Rollout runs started outside your area. Grow it by whole cells (same cell size), then record there:
+  blue_block: area x=[3.300, 3.360] y=[0.790, 0.850] -> areaXMin 3.28 ; areaXMax 3.38 ; areaYMin 0.77 ; areaYMax 0.87 ; numCellW 5 ; numCellH 5
+  green_block: area x=[3.420, 3.480] y=[0.790, 0.850] -> areaXMin 3.4 ; areaXMax 3.5 ; areaYMin 0.77 ; areaYMax 0.87 ; numCellW 5 ; numCellH 5
+  red_block: area x=[3.360, 3.420] y=[0.690, 0.750] -> areaXMin 3.34 ; areaXMax 3.42 ; areaYMin 0.67 ; areaYMax 0.77 ; numCellW 4 ; numCellH 5
+
+WARNING   The rollout's checkpoint was trained on 'group2/toyblocks_v3', not on /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/datasets/Group2-ToyBlocksCollection/toyblocks_v3; the comparison describes a dataset the policy did not learn from  [checkpoints/act_v3]
+WARNING   'blue_block': 7 of 15 sampled cell(s) are not covered by the dataset (8 run(s), 7 failed)  [blue_block/cell/(-1, -1), blue_block/cell/(1, -1), blue_block/cell/(3, -1) (+4 more)]
+WARNING   'green_block': 8 of 13 sampled cell(s) are not covered by the dataset (10 run(s), 8 failed)  [green_block/cell/(-1, -1), green_block/cell/(2, -1), green_block/cell/(3, 0) (+5 more)]
+WARNING   'red_block': 9 of 13 sampled cell(s) are not covered by the dataset (13 run(s), 10 failed)  [red_block/cell/(-1, -1), red_block/cell/(0, -1), red_block/cell/(1, -1) (+6 more)]
+
+RESULT: the dataset does NOT cover every rollout run; see above
+
+================================================================================
+
+Store   : stores/toyblocks_v3
+Spec    : image_augmentation
+Rollout : 20261219-190052  (eval/toy_blocks_wide_eval.py, seed 3)
+Runs    : 17 finished, 6 succeeded
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K, 3x3 cells, >= 1 episodes each
+  covered: 17/17 runs (100%)
+  success: 6/17 covered vs 0/0 not covered
+
+In distribution (covered on every axis: image_augmentation): 17/17 runs (100%)
+  success 6/17 in distribution vs 0/0 outside
+
+WARNING   The rollout's checkpoint was trained on 'group2/toyblocks_v3', not on /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/datasets/Group2-ToyBlocksCollection/toyblocks_v3; the comparison describes a dataset the policy did not learn from  [checkpoints/act_v3]
+
+RESULT: the dataset covers every rollout run
+
+================================================================================
+
+COMBINED (all spec files together)
+Rollout : 20261219-190052
+Specs   : object_pose, image_augmentation
+
+In distribution on every axis (object_pose, image_augmentation): 1/17 runs (6%)
+  success 1/1 in distribution vs 5/16 outside
+
+RESULT: the dataset does NOT cover every rollout run on every axis
+
+Findings written to stores/toyblocks_v3/findings/
+Figures written to stores/toyblocks_v3/figures/compare/ (4):
+  stores/toyblocks_v3/figures/compare/object_pose__20261219-190052__blue_block.png
+  stores/toyblocks_v3/figures/compare/object_pose__20261219-190052__green_block.png
+  stores/toyblocks_v3/figures/compare/object_pose__20261219-190052__red_block.png
+  stores/toyblocks_v3/figures/compare/image_augmentation__20261219-190052__rect_light.png

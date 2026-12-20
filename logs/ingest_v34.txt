@@ -1,0 +1,2 @@
+Wrote stores/toyblocks_v34/dataset.ttl: 243 episode(s), objects blue_block, green_block, red_block
+Next: verify --store stores/toyblocks_v34 --spec <your spec>.ttl (one --spec per axis; copies of specs/<task>/*.ttl, filled in)

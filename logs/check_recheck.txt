@@ -1,0 +1,56 @@
+claim                                                     | report | logs | result
+v2 seed 1: log written after the fix merge                | after 20261215-172143 | 20261219-174343 | PASS
+v2 seed 1: public eval file                               | eval/toy_blocks_collection_eval.py | eval/toy_blocks_collection_eval.py | PASS
+v2 seed 1: eval file SHA-256 matches fork 408b0cd         | e14a0997c2c7 | e14a0997c2c7 | PASS
+v2 seed 1: eval SHA-256 matches local eval file           | e14a0997c2c7 | e14a0997c2c7 | PASS
+v2 seed 1: episode length                                 | 60 | 60 | PASS
+v2 seed 1: no aborted episodes                            | 0 | 0 | PASS
+v2 seed 2: log written after the fix merge                | after 20261215-172143 | 20261219-180240 | PASS
+v2 seed 2: public eval file                               | eval/toy_blocks_collection_eval.py | eval/toy_blocks_collection_eval.py | PASS
+v2 seed 2: eval file SHA-256 matches fork 408b0cd         | e14a0997c2c7 | e14a0997c2c7 | PASS
+v2 seed 2: eval SHA-256 matches local eval file           | e14a0997c2c7 | e14a0997c2c7 | PASS
+v2 seed 2: episode length                                 | 60 | 60 | PASS
+v2 seed 2: no aborted episodes                            | 0 | 0 | PASS
+v2 seed 3: log written after the fix merge                | after 20261215-172143 | 20261219-180444 | PASS
+v2 seed 3: public eval file                               | eval/toy_blocks_collection_eval.py | eval/toy_blocks_collection_eval.py | PASS
+v2 seed 3: eval file SHA-256 matches fork 408b0cd         | e14a0997c2c7 | e14a0997c2c7 | PASS
+v2 seed 3: eval SHA-256 matches local eval file           | e14a0997c2c7 | e14a0997c2c7 | PASS
+v2 seed 3: episode length                                 | 60 | 60 | PASS
+v2 seed 3: no aborted episodes                            | 0 | 0 | PASS
+v2: rollouts                                              | 51 | 51 | PASS
+v2: successes                                             | 0 | 0 | PASS
+v2: exact 95 percent interval (percent)                   | (0, 7) | (0, 7) | PASS
+v3 seed 1: log written after the fix merge                | after 20261215-172143 | 20261219-174210 | PASS
+v3 seed 1: public eval file                               | eval/toy_blocks_collection_eval.py | eval/toy_blocks_collection_eval.py | PASS
+v3 seed 1: eval file SHA-256 matches fork 408b0cd         | e14a0997c2c7 | e14a0997c2c7 | PASS
+v3 seed 1: eval SHA-256 matches local eval file           | e14a0997c2c7 | e14a0997c2c7 | PASS
+v3 seed 1: episode length                                 | 60 | 60 | PASS
+v3 seed 1: no aborted episodes                            | 0 | 0 | PASS
+v3 seed 2: log written after the fix merge                | after 20261215-172143 | 20261219-182402 | PASS
+v3 seed 2: public eval file                               | eval/toy_blocks_collection_eval.py | eval/toy_blocks_collection_eval.py | PASS
+v3 seed 2: eval file SHA-256 matches fork 408b0cd         | e14a0997c2c7 | e14a0997c2c7 | PASS
+v3 seed 2: eval SHA-256 matches local eval file           | e14a0997c2c7 | e14a0997c2c7 | PASS
+v3 seed 2: episode length                                 | 60 | 60 | PASS
+v3 seed 2: no aborted episodes                            | 0 | 0 | PASS
+v3 seed 3: log written after the fix merge                | after 20261215-172143 | 20261219-190731 | PASS
+v3 seed 3: public eval file                               | eval/toy_blocks_collection_eval.py | eval/toy_blocks_collection_eval.py | PASS
+v3 seed 3: eval file SHA-256 matches fork 408b0cd         | e14a0997c2c7 | e14a0997c2c7 | PASS
+v3 seed 3: eval SHA-256 matches local eval file           | e14a0997c2c7 | e14a0997c2c7 | PASS
+v3 seed 3: episode length                                 | 60 | 60 | PASS
+v3 seed 3: no aborted episodes                            | 0 | 0 | PASS
+v3: rollouts                                              | 51 | 51 | PASS
+v3: successes                                             | 48 | 48 | PASS
+v3: exact 95 percent interval (percent)                   | (84, 99) | (84, 99) | PASS
+v3: successes per seed                                    | {1: 17, 2: 15, 3: 16} | {1: 17, 2: 15, 3: 16} | PASS
+v3: failed episodes (seed, episode)                       | [(2, 3), (2, 16), (3, 5)] | [(2, 3), (2, 16), (3, 7)] | FAIL
+v3: runs and failures with green y at least 0.84          | (9, 3) | (9, 3) | PASS
+v3: runs and failures with green y below 0.84             | (42, 0) | (42, 0) | PASS
+v3: Fisher p at green y 0.84                              | 0.004 | 0.004 | PASS
+v3: Fisher p at green y 0.83                              | 0.1 | 0.097 | PASS
+v3: failed runs have green y 0.845 to 0.847               | 0.845 to 0.847 | [0.842, 0.845, 0.846] | FAIL
+v3: all start conditions distinct                         | 51 | 51 | PASS
+seed 1: v2 and v3 start from the same conditions (paired) | same | same | PASS
+seed 2: v2 and v3 start from the same conditions (paired) | same | same | PASS
+seed 3: v2 and v3 start from the same conditions (paired) | same | same | PASS
+
+51 PASS, 2 FAIL

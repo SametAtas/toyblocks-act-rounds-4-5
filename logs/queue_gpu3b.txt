@@ -1,0 +1,2 @@
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-19 17:52:42 START gpu3 logs/roll_v2_pub_s3.txt

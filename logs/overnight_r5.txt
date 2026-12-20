@@ -1,0 +1,100 @@
+2026-12-20 04:47:06 training v4 ok
+2026-12-20 04:47:06 training v34 ok
+2026-12-20 04:47:06 training v34aug ok
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 04:47:26 START gpu1 logs/roll_v4_pub_s1.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 04:47:46 START gpu2 logs/roll_v34_pub_s1.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 04:48:06 START gpu3 logs/roll_v34aug_pub_s1.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 04:48:26 START gpu1 logs/roll_v4_pub_s2.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 04:48:46 START gpu2 logs/roll_v34_pub_s2.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 04:49:06 START gpu3 logs/roll_v34aug_pub_s2.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 04:49:26 START gpu1 logs/roll_v4_pub_s3.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 04:49:46 START gpu2 logs/roll_v34_pub_s3.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 04:50:06 START gpu3 logs/roll_v34aug_pub_s3.txt
+2026-12-20 05:28:28 END exit=0 logs/roll_v34_pub_s1.txt :: Final success rate: 1.000  [17/17]
+2026-12-20 05:28:28 QUEUE DONE gpu2
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 05:28:49 START gpu2 logs/roll_v4_wide_s1.txt
+2026-12-20 05:29:05 END exit=0 logs/roll_v34_pub_s2.txt :: Final success rate: 1.000  [17/17]
+2026-12-20 05:29:05 QUEUE DONE gpu2
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 05:29:25 START gpu2 logs/roll_v34_wide_s1.txt
+2026-12-20 05:29:35 END exit=0 logs/roll_v34_pub_s3.txt :: Final success rate: 1.000  [17/17]
+2026-12-20 05:29:35 QUEUE DONE gpu2
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 05:29:55 START gpu2 logs/roll_v34aug_wide_s1.txt
+2026-12-20 05:43:29 END exit=0 logs/roll_v4_pub_s2.txt :: Final success rate: 0.235  [4/17]
+2026-12-20 05:43:29 QUEUE DONE gpu1
+2026-12-20 05:43:37 END exit=0 logs/roll_v4_pub_s1.txt :: Final success rate: 0.235  [4/17]
+2026-12-20 05:43:37 QUEUE DONE gpu1
+2026-12-20 05:44:14 END exit=0 logs/roll_v34aug_pub_s1.txt :: Final success rate: 0.176  [3/17]
+2026-12-20 05:44:14 QUEUE DONE gpu3
+2026-12-20 05:44:14 END exit=0 logs/roll_v34aug_pub_s2.txt :: Final success rate: 0.294  [5/17]
+2026-12-20 05:44:14 QUEUE DONE gpu3
+2026-12-20 05:44:19 END exit=0 logs/roll_v34aug_pub_s3.txt :: Final success rate: 0.353  [6/17]
+2026-12-20 05:44:19 QUEUE DONE gpu3
+2026-12-20 05:47:23 END exit=0 logs/roll_v4_pub_s3.txt :: Final success rate: 0.235  [4/17]
+2026-12-20 05:47:23 QUEUE DONE gpu1
+2026-12-20 06:15:40 END exit=0 logs/roll_v34_wide_s1.txt :: Final success rate: 0.824  [14/17]
+2026-12-20 06:15:40 QUEUE DONE gpu2
+2026-12-20 06:28:37 END exit=0 logs/roll_v34aug_wide_s1.txt :: Final success rate: 0.235  [4/17]
+2026-12-20 06:28:37 QUEUE DONE gpu2
+2026-12-20 06:29:45 END exit=0 logs/roll_v4_wide_s1.txt :: Final success rate: 0.118  [2/17]
+2026-12-20 06:29:45 QUEUE DONE gpu2
+2026-12-20 06:29:45 official totals over seeds 1 to 3, of 51: {'v4': 12, 'v34': 51, 'v34aug': 14} winner by logs/selection_rule.txt: act_v34
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 06:30:05 START gpu1 logs/roll_v34_pub_s7.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 06:30:25 START gpu2 logs/roll_v3_pub_s7.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 06:30:45 START gpu3 logs/roll_v34_pub_s8.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 06:31:05 START gpu1 logs/roll_v3_pub_s8.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 06:31:25 START gpu2 logs/roll_v34_pub_s9.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 06:31:45 START gpu3 logs/roll_v3_pub_s9.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 06:32:05 START gpu1 logs/roll_v34_pub_s4.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 06:32:25 START gpu2 logs/roll_v34_pub_s5.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 06:32:45 START gpu3 logs/roll_v34_pub_s6.txt
+2026-12-20 07:10:42 END exit=0 logs/roll_v34_pub_s7.txt :: Final success rate: 1.000  [17/17]
+2026-12-20 07:10:42 QUEUE DONE gpu1
+2026-12-20 07:10:49 END exit=0 logs/roll_v3_pub_s7.txt :: Final success rate: 1.000  [17/17]
+2026-12-20 07:10:49 QUEUE DONE gpu2
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 07:11:02 START gpu1 logs/roll_v34_wide_s2.txt
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-20 07:11:22 START gpu2 logs/roll_v34_wide_s3.txt
+2026-12-20 07:11:59 END exit=0 logs/roll_v3_pub_s8.txt :: Final success rate: 1.000  [17/17]
+2026-12-20 07:11:59 QUEUE DONE gpu1
+2026-12-20 07:12:05 END exit=0 logs/roll_v34_pub_s4.txt :: Final success rate: 1.000  [17/17]
+2026-12-20 07:12:05 QUEUE DONE gpu1
+2026-12-20 07:12:24 END exit=0 logs/roll_v34_pub_s5.txt :: Final success rate: 1.000  [17/17]
+2026-12-20 07:12:24 QUEUE DONE gpu2
+2026-12-20 07:12:35 END exit=0 logs/roll_v34_pub_s9.txt :: Final success rate: 0.941  [16/17]
+2026-12-20 07:12:35 QUEUE DONE gpu2
+2026-12-20 07:13:18 END exit=0 logs/roll_v34_pub_s8.txt :: Final success rate: 1.000  [17/17]
+2026-12-20 07:13:18 QUEUE DONE gpu3
+2026-12-20 07:15:19 END exit=0 logs/roll_v34_pub_s6.txt :: Final success rate: 0.941  [16/17]
+2026-12-20 07:15:19 QUEUE DONE gpu3
+2026-12-20 07:18:12 END exit=0 logs/roll_v3_pub_s9.txt :: Final success rate: 0.706  [12/17]
+2026-12-20 07:18:12 QUEUE DONE gpu3
+2026-12-20 07:46:35 END exit=0 logs/roll_v34_wide_s2.txt :: Final success rate: 0.824  [14/17]
+2026-12-20 07:46:35 QUEUE DONE gpu1
+2026-12-20 07:50:29 END exit=0 logs/roll_v34_wide_s3.txt :: Final success rate: 0.647  [11/17]
+2026-12-20 07:50:29 QUEUE DONE gpu2
+2026-12-20 07:50:29 v34 pub {4: 17, 5: 17, 6: 16, 7: 17, 8: 17, 9: 16}
+2026-12-20 07:50:29 v34 wide {2: 14, 3: 11}
+2026-12-20 07:50:29 v3 pub {7: 17, 8: 17, 9: 12}
+2026-12-20 07:50:29 ALL DONE

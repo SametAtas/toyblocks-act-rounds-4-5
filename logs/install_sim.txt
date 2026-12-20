@@ -1,0 +1,52 @@
+git submodule update --init --recursive
+bash scripts/install_sim_host.sh
+== Host graphics libraries ==
+cmake 4.5.1
+== Git submodules ==
+== Installing pinned packages (requirements-sim.txt) ==
+Using Python 3.11.16 environment at: .venv-sim
+Resolved 298 packages in 10.30s
+Uninstalled 2 packages in 6ms
+Installed 2 packages in 15ms
+ ~ decord==0.6.0
+ - flash-attn==2.8.3.post2 (from https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.3.post2/flash_attn-2.8.3.post2%2Bcu12torch2.7cxx11abiTRUE-cp311-cp311-linux_x86_64.whl)
+ + flash-attn==2.8.3.post2+cu12torch2.7cxx11abitrue (from https://github.com/Dao-AILab/flash-attention/releases/download/v2.8.3.post2/flash_attn-2.8.3.post2%2Bcu12torch2.7cxx11abiTRUE-cp311-cp311-linux_x86_64.whl)
+== Installing Isaac Lab and packages/simulator (editable) ==
+Using Python 3.11.16 environment at: .venv-sim
+Resolved 7 packages in 212ms
+   Building isaaclab-mimic @ file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab_mimic
+   Building isaaclab-rl @ file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab_rl
+   Building isaaclab @ file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab
+   Building isaaclab-tasks @ file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab_tasks
+   Building isaaclab-contrib @ file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab_contrib
+   Building isaaclab-assets @ file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab_assets
+   Building simulator @ file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/packages/simulator
+      Built isaaclab-mimic @ file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab_mimic
+      Built isaaclab-contrib @ file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab_contrib
+      Built isaaclab-assets @ file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab_assets
+      Built isaaclab-tasks @ file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab_tasks
+      Built isaaclab @ file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab
+      Built isaaclab-rl @ file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab_rl
+      Built simulator @ file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/packages/simulator
+Prepared 7 packages in 320ms
+Uninstalled 7 packages in 4ms
+Installed 7 packages in 1ms
+ ~ isaaclab==0.54.3 (from file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab)
+ ~ isaaclab-assets==0.2.4 (from file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab_assets)
+ ~ isaaclab-contrib==0.0.2 (from file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab_contrib)
+ ~ isaaclab-mimic==1.0.16 (from file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab_mimic)
+ ~ isaaclab-rl==0.5.0 (from file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab_rl)
+ ~ isaaclab-tasks==0.11.14 (from file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/dependencies/IsaacLab/source/isaaclab_tasks)
+ ~ simulator==0.3.0 (from file:///home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/packages/simulator)
+== Import check ==
+isaacsim   5.1.0.0
+isaaclab   0.54.3
+leisaac    0.4.0
+lerobot    0.4.4
+simulator  0.3.0
+torch      2.7.0+cu128
+numpy      1.26.0
+torch CUDA: True
+
+Done. Start a simulator shell with:  make launch-sim
+(or: source scripts/sim_env.sh)

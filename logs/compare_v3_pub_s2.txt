@@ -1,0 +1,59 @@
+Store   : stores/toyblocks_v3
+Spec    : object_pose
+Rollout : 20261219-182402  (eval/toy_blocks_collection_eval.py, seed 2)
+Runs    : 17 finished, 15 succeeded
+
+[blue_block] your area x=3.300..3.360 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 1 episodes each
+  covered: 7/7 sampled cells, 17/17 runs (100%)
+  success: 15/17 covered vs 0/0 not covered
+
+[green_block] your area x=3.420..3.480 y=0.790..0.850, cell 0.02 x 0.02, 3x3 cells, >= 1 episodes each
+  covered: 9/9 sampled cells, 17/17 runs (100%)
+  success: 15/17 covered vs 0/0 not covered
+
+[red_block] your area x=3.360..3.420 y=0.690..0.750, cell 0.02 x 0.02, 3x3 cells, >= 1 episodes each
+  covered: 8/8 sampled cells, 17/17 runs (100%)
+  success: 15/17 covered vs 0/0 not covered
+
+In distribution (covered on every axis: object_pose): 17/17 runs (100%)
+  success 15/17 in distribution vs 0/0 outside
+
+WARNING   The rollout's checkpoint was trained on 'group2/toyblocks_v3', not on /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/datasets/Group2-ToyBlocksCollection/toyblocks_v3; the comparison describes a dataset the policy did not learn from  [checkpoints/act_v3]
+
+RESULT: the dataset covers every rollout run
+
+================================================================================
+
+Store   : stores/toyblocks_v3
+Spec    : image_augmentation
+Rollout : 20261219-182402  (eval/toy_blocks_collection_eval.py, seed 2)
+Runs    : 17 finished, 15 succeeded
+
+[rect_light] intensity=2500..8000  temperature=3000..6500 K, 3x3 cells, >= 1 episodes each
+  covered: 17/17 runs (100%)
+  success: 15/17 covered vs 0/0 not covered
+
+In distribution (covered on every axis: image_augmentation): 17/17 runs (100%)
+  success 15/17 in distribution vs 0/0 outside
+
+WARNING   The rollout's checkpoint was trained on 'group2/toyblocks_v3', not on /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/datasets/Group2-ToyBlocksCollection/toyblocks_v3; the comparison describes a dataset the policy did not learn from  [checkpoints/act_v3]
+
+RESULT: the dataset covers every rollout run
+
+================================================================================
+
+COMBINED (all spec files together)
+Rollout : 20261219-182402
+Specs   : object_pose, image_augmentation
+
+In distribution on every axis (object_pose, image_augmentation): 17/17 runs (100%)
+  success 15/17 in distribution vs 0/0 outside
+
+RESULT: the dataset covers every rollout run on every axis
+
+Findings written to stores/toyblocks_v3/findings/
+Figures written to stores/toyblocks_v3/figures/compare/ (4):
+  stores/toyblocks_v3/figures/compare/object_pose__20261219-182402__blue_block.png
+  stores/toyblocks_v3/figures/compare/object_pose__20261219-182402__green_block.png
+  stores/toyblocks_v3/figures/compare/object_pose__20261219-182402__red_block.png
+  stores/toyblocks_v3/figures/compare/image_augmentation__20261219-182402__rect_light.png

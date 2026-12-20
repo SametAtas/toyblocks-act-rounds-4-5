@@ -1,0 +1,6 @@
+Simulator environment active: Python 3.11.16, /home/samet/semester-2/physical-ai/group_project/physical-ai26-course-project/.venv-sim/bin/python
+2026-12-19 22:31:14 START gpu2 logs/roll_v3h25_pub_s2.txt
+2026-12-19 23:29:19 END exit=0 logs/roll_v3h25_pub_s2.txt :: Final success rate: 0.176  [3/17]
+2026-12-19 23:29:19 START gpu2 logs/roll_v3h25_pub_s3.txt
+2026-12-20 00:24:48 END exit=0 logs/roll_v3h25_pub_s3.txt :: Final success rate: 0.000  [0/17]
+2026-12-20 00:24:48 QUEUE DONE gpu2
