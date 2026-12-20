@@ -16,6 +16,14 @@ Most v3 failures had the green block near the top edge of its range (y of at lea
 
 ![The same start for both policies: v3 closes its gripper above the green block, v3 + v4 lifts it](media/same_start_v3_vs_v34.png)
 
+
+
+https://github.com/user-attachments/assets/72f3215a-9cb0-43c2-b963-36e411a2a64a
+
+The video shows v3 and v3 + v4 on the same start (official seed 2, episode 3), where v3 misses the green block.
+
+
+
 Round 5 collected v4 (163 state machine episodes with 5 cm block offsets) and trained three policies: v4 alone, v3 + v4, and v3 + v4 with image augmentation. The rule for choosing the final policy was written before any round 5 result (logs/selection_rule.txt).
 
 | Policy | Official seeds 1 to 3 | Official seeds 4 to 9 | Wider test seeds 1 to 3 |
