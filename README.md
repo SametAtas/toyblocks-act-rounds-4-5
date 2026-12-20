@@ -2,27 +2,19 @@
 
 Logs and scripts for rounds 4 and 5 of our Group 2 course project in the TAICA Physical AI course (Toy Blocks Collection, Entry Level). Rounds 1 to 3, the datasets v1 to v3 and the first ACT policies are in the group's repositories, linked below.
 
-![The task scene: a Franka arm, the three blocks and the storage box](media/scene.png)
-
 A single arm has to put the green bridge, the red triangle and the blue cylinder into the box. Each test episode moves the blocks by up to 3 cm and changes the light.
-
-## What these rounds did
-
-Round 4 tested the v3 policy more strictly: six new evaluation seeds (4 to 9), a wider test where blocks move up to 5 cm instead of 3 cm, shorter execution horizons (50, 25 and 10 of the 100 predicted actions), and a policy trained on 50 of the 80 v3 episodes.
-
-Most v3 failures had the green block near the top edge of its range (y of at least 0.84 m). Round 5 added data around that edge, and v3 + v4 removed 11 of the 13 v3 failures on seeds 1 to 9.
-
-![Green block start positions on seeds 1 to 9 for v3 and v3 + v4, with failed episodes marked](media/green_block_failures.png)
-
-![The same start for both policies: v3 closes its gripper above the green block, v3 + v4 lifts it](media/same_start_v3_vs_v34.png)
-
-
 
 https://github.com/user-attachments/assets/72f3215a-9cb0-43c2-b963-36e411a2a64a
 
 The video shows v3 and v3 + v4 on the same start (official seed 2, episode 3), where v3 misses the green block.
 
+## What these rounds did
 
+Round 4 tested the v3 policy more strictly: six new evaluation seeds (4 to 9), a wider test where blocks move up to 5 cm instead of 3 cm, shorter execution horizons (50, 25 and 10 of the 100 predicted actions), and a policy trained on 50 of the 80 v3 episodes. Running only part of each predicted chunk made v3 worse at every step (27, 7 and 0 of 51, against 48 with all 100 actions).
+
+Most v3 failures had the green block near the top edge of its range (y of at least 0.84 m). Round 5 added data around that edge, and v3 + v4 removed 11 of the 13 v3 failures on seeds 1 to 9.
+
+![Green block start positions on seeds 1 to 9 for v3 and v3 + v4, with failed episodes marked](media/green_block_failures.png)
 
 Round 5 collected v4 (163 state machine episodes with 5 cm block offsets) and trained three policies: v4 alone, v3 + v4, and v3 + v4 with image augmentation. The rule for choosing the final policy was written before any round 5 result (logs/selection_rule.txt).
 
@@ -30,12 +22,6 @@ Round 5 collected v4 (163 state machine episodes with 5 cm block offsets) and tr
 | --- | --- | --- | --- |
 | v3 (80 episodes) | 48/51 | 92/102 | 19/51 |
 | v3 + v4 (243 episodes) | 51/51 | 100/102 | 39/51 |
-
-![Successes out of 51 on official seeds 1 to 3 for every policy](media/results_seeds_1_to_3.png)
-
-Running only part of each predicted chunk made the v3 policy worse at every step:
-
-![v3 successes when 100, 50, 25 or 10 of the 100 predicted actions are run per prediction](media/execution_horizon.png)
 
 The full results and their analysis are in the group's course report.
 
@@ -47,7 +33,7 @@ The full results and their analysis are in the group's course report.
 - logs: every text log of rounds 4 and 5 (installs, collection, merges, training, rollouts)
 - outputs/rollout: one JSONL file per rollout run, with each episode's start positions, light and result
 - outputs/train: the final training configuration of each new policy
-- media: the figures in this README
+- media: the figure in this README
 - MANIFEST.txt: which logs are results and which are smoke tests or aborted runs
 
 ## Checking the numbers
